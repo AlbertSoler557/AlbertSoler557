@@ -37,15 +37,3 @@ Afinador de guitarra i baix en temps real, fet amb **Python**.
   <img src="https://img.shields.io/badge/Ubuntu-E95420?logo=ubuntu&logoColor=white">
   <img src="https://img.shields.io/badge/Zsh-1a1b27?logo=zsh&logoColor=white">
 </p>
-
----
-
-## 📊 Estadístiques de GitHub
-
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=AlbertSoler557&show_icons=true&hide_border=true&bg_color=1a1b27&title_color=0a66c2&text_color=38bdae&icon_color=1db954">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlbertSoler557&layout=donut&hide_border=true&bg_color=1a1b27&title_color=0a66c2&text_color=38bdae&icon_color=1db954">
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=AlbertSoler557&hide_border=true&background=1a1b27&ring=1db954&fire=0a66c2&currStreakLabel=bb9af7&sideNums=70a5fd&sideLabels=70a5fd&currStreakNum=bb9af7&dates=38bdae">
-</p>
