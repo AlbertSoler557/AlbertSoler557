@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/AlbertSoler557/AlbertSoler557/main/banner.svg?v=2" width="100%" alt="Albert López Soler"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/AlbertSoler557/AlbertSoler557/main/banner.svg?v=3" width="100%" alt="Albert López Soler"></p>
 
 <p align="center">🎸 Música &nbsp;|&nbsp; 🐧 Linux i open source &nbsp;|&nbsp; 💻 Programació</p>
 
