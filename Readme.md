@@ -1,4 +1,4 @@
-<p align="center"><img src="banner.svg" width="100%" alt="Líder"></p>
+<p align="center"><img src="banner.svg" width="100%" alt="Albert López Soler"></p>
 
 <p align="center">🎸 Música &nbsp;|&nbsp; 🐧 Linux i open source &nbsp;|&nbsp; 💻 Programació</p>
 
