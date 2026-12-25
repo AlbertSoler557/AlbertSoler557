@@ -3,7 +3,8 @@
 <p align="center">🎸 Música &nbsp;|&nbsp; 🐧 Linux i open source &nbsp;|&nbsp; 💻 Programació</p>
 
 <p align="center">
-  <a href="https://albertsoler557.github.io"><img src="https://img.shields.io/badge/Portfolio-albertsoler557.github.io-1db954"></a>
+  <a href="https://albertsoler557.github.io"><img src="https://img.shields.io/badge/Portfoli-555555"></a>
+  <a href="https://albertsoler557.github.io"><img src="https://img.shields.io/badge/albertsoler557.github.io-1db954"></a>
   <a href="https://www.linkedin.com/in/albert-lópez-soler-aa88743b3/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?logo=linkedin&logoColor=white"></a>
 </p>
 
