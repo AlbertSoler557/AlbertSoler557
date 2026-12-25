@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://albertsoler557.github.io"><img src="https://img.shields.io/badge/Portfolio-albertsoler557.github.io-1db954"></a>
-  <a href="https://www.linkedin.com/in/EL-TEU-PERFIL"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?logo=linkedin&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/albert-lópez-soler-aa88743b3/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?logo=linkedin&logoColor=white"></a>
   <img src="https://komarev.com/ghpvc/?username=AlbertSoler557&label=Visites+al+perfil&color=1db954">
 </p>
 
@@ -15,7 +15,7 @@
 - 🎓 Estudio Enginyeria en Sistemes Audiovisuals a la **UPF**
 - 🎶 M'interessa la **música** tant com la **programació**
 - 🐧 M'agrada l'administració de sistemes **Linux** i les eines **open source**
-- 📫 Contacta'm per [LinkedIn](https://www.linkedin.com/in/EL-TEU-PERFIL)
+- 📫 Contacta'm per [LinkedIn](https://www.linkedin.com/in/albert-lópez-soler-aa88743b3/)
 
 ---
 
